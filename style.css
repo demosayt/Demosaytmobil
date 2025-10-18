@@ -1,0 +1,18 @@
+body { font-family: 'Roboto', sans-serif; margin:0; background:#0d1b2a; color:#fff; }
+* { box-sizing:border-box; }
+header { display:flex; justify-content:space-between; align-items:center; padding:15px 20px; background:#0b1622; position:sticky; top:0; z-index:999;}
+.logo { font-weight:700; font-size:22px; }
+nav ul { list-style:none; display:flex; gap:15px; margin:0; padding:0; }
+nav ul li a { color:#fff; text-decoration:none; font-weight:500;}
+nav ul li a:hover{ color:#ff4c29;}
+.menu-toggle { display:none; font-size:24px; cursor:pointer; color:#fff; }
+.hero { text-align:center; padding:80px 15px; background:linear-gradient(rgba(13,27,42,0.8),rgba(13,27,42,0.8)),url('https://images.openai.com/static-rsc-1/jwXUtjRzT9ckiyxjlBV_DNvUyn-FEkeCFjtbqzJfuA1CJtF4d9GXLlxl4fMelyeVspBfmm3UaZGgBh-3EfNOmcbitrURFFHwwlHQ_9YNMQ7FU5pJFDXVquZDF18KzL73trschlLVi8AAv2Mi7BUF3g') no-repeat center/cover; background-size:cover;}
+.hero h1{font-family:'Montserrat',sans-serif;font-size:32px;margin-bottom:15px;}
+.hero p{font-size:18px;margin-bottom:25px;}
+.hero button{padding:12px 25px;font-size:16px;border-radius:10px;background:#ff4c29;color:#fff;border:none;cursor:pointer;}
+section{padding:40px 15px;}
+.match-table .match{background:#1b2a44; padding:15px; border-radius:10px; margin-bottom:10px; display:flex; justify-content:space-between; flex-wrap:wrap;}
+.virtual-cards, .promo-cards{display:flex; overflow-x:auto; gap:10px; padding:10px 0;}
+.virtual-card, .promo-card{min-width:180px; background:#1b2a44; border-radius:12px; padding:15px; flex-shrink:0;}
+footer{background:#0b1622; color:#fff; text-align:center; padding:20px 0; margin-top:20px;}
+@media(max-width:768px){nav ul{flex-direction:column; display:none;} nav ul.active{display:flex;} .menu-toggle{display:block;}}
